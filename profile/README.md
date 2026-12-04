@@ -40,10 +40,23 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 The App uses Google sign-in. Hosted generation is paused. The public compiler and its recorded-response tests run without a model account. Earlier model evaluation produced mixed results. Consistent answer-quality and efficiency gains remain to be measured.
 
-## Related projects
+## Where the code lives
 
-[DOXA](https://github.com/sargonxg/DOXA-by-TACITUS) examines framing and attribution in documents. [Workbench](https://github.com/sargonxg/tacitus-workbench) provides source and output inspection tools. [The research index](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/main/research) links primary papers to engineering questions.
+Active code spans this organization and the founder's account ([@sargonxg](https://github.com/sargonxg)). This table is the maintained index; the full list with licenses is the [public project map](https://github.com/sargonxg/sargonxg/blob/main/docs/PUBLIC_PROJECT_MAP.md).
 
-Active code spans this organization and the founder’s account. The repository links above identify the maintained locations. Source material and third-party projects retain their own terms.
+| Repository | What it is | Status |
+| :--- | :--- | :--- |
+| [TACITUS Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) | Source-linked graphs and bounded context from exact passages; offline policy workflows | Reference implementation, tested in CI, Apache-2.0 |
+| [Open starter](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS) | Early notebooks with a pinned copy of the maintained pipeline | Reference, Apache-2.0 |
+| [DOXA](https://github.com/sargonxg/DOXA-by-TACITUS) | Compare framing and evidence of prejudice in documents and transcripts; runs locally | Runnable, releases available |
+| [Workbench](https://github.com/sargonxg/tacitus-workbench) | Inspect claims, citations and omissions beside source passages | Local tool, hosted multiuser use unsupported |
+| [Middle East political analysis](https://github.com/sargonxg/Syria-political-analysis) | Historical conflict atlas and source toolkit | Runnable research toolkit |
+| [TCGC benchmark](https://github.com/sargonxg/TCGC_TACITUS-Conflict-Grammar-Corpus_BENCHMARK) | Conflict-grammar corpus and scorer | Alpha |
+| [DIALECTICA](https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3) | Rust capsule compiler and knowledge-engine development | Research, in development |
+| [AGON](https://github.com/sargonxg/AGON) | Experimental Rust conflict and evidence engine | Research, in development |
+
+Source material and third-party projects retain their own terms. Where a repository declares no license, its README states the terms.
+
+[Security policy](https://github.com/TACITUS-me/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/TACITUS-me/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/TACITUS-me/.github/blob/main/SUPPORT.md) · [Code of conduct](https://github.com/TACITUS-me/.github/blob/main/CODE_OF_CONDUCT.md)
 
 [Build a context system with TACITUS](https://tacitus.me/consulting/) · [Contact](mailto:hello@tacitus.me)
