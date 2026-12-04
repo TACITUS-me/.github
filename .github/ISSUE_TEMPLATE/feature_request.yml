@@ -1,0 +1,16 @@
+name: Feature or documentation request
+description: Suggest an improvement or point out a gap in the docs
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The task you are trying to do
+      description: Describe the job first, then any solution you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and constraints
+      description: Sources, example inputs, or limits (licensing, offline use) that matter.
