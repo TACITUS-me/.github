@@ -56,6 +56,8 @@ Active code spans this organization and the founder's account ([@sargonxg](https
 | [AGON](https://github.com/sargonxg/AGON) | Experimental Rust conflict and evidence engine | Research, in development |
 | [KAIROS](https://github.com/sargonxg/KAIROS-temporal-vision-TACITUS) | Experimental Rust temporal analysis for policy and institutional text | Research, in development |
 
+Archived historical predecessors remain under this organization for provenance ([A2 PRAXIS cloud prototype](https://github.com/TACITUS-me/A2_PRAXIS_CLOUD_TACITUS), [DIALECTICA A2](https://github.com/TACITUS-me/DIALECTICA_by_TACITUS_A2)) and are not active product surfaces.
+
 Source material and third-party projects retain their own terms. Where a repository declares no license, its README states the terms.
 
 [Security policy](https://github.com/TACITUS-me/.github/blob/main/SECURITY.md) · [Contributing](https://github.com/TACITUS-me/.github/blob/main/CONTRIBUTING.md) · [Support](https://github.com/TACITUS-me/.github/blob/main/SUPPORT.md) · [Code of conduct](https://github.com/TACITUS-me/.github/blob/main/CODE_OF_CONDUCT.md)
