@@ -25,7 +25,7 @@ A compact graph connects evidence, decisions and qualifications so a task can se
 ```sh
 git clone https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open.git
 cd TACITUS-Knowledge-Pipeline-open/reference-pipeline
-PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
 [Build and import a complete handoff](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md) · [Organization starter with a pinned implementation](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS)
@@ -54,6 +54,7 @@ Active code spans this organization and the founder's account ([@sargonxg](https
 | [TCGC benchmark](https://github.com/sargonxg/TCGC_TACITUS-Conflict-Grammar-Corpus_BENCHMARK) | Conflict-grammar corpus and scorer | Alpha |
 | [DIALECTICA](https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3) | Rust capsule compiler and knowledge-engine development | Research, in development |
 | [AGON](https://github.com/sargonxg/AGON) | Experimental Rust conflict and evidence engine | Research, in development |
+| [KAIROS](https://github.com/sargonxg/KAIROS-temporal-vision-TACITUS) | Experimental Rust temporal analysis for policy and institutional text | Research, in development |
 
 Source material and third-party projects retain their own terms. Where a repository declares no license, its README states the terms.
 
