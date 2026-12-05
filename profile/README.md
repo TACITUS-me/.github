@@ -22,7 +22,7 @@ Engineering teams auditing TACITUS should start with the founder's [inspectable 
 
 ## Start with working code
 
-The [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) builds source-linked graphs and bounded context from exact passages and authored interpretations. It includes a generic team-knowledge ontology, task layers, BM25 selection, bounded graph expansion and explicit App import.
+The [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) ([Syria→Workbench golden path](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/docs/GOLDEN_PATH.md)) builds source-linked graphs and bounded context from exact passages and authored interpretations. It includes a generic team-knowledge ontology, task layers, BM25 selection, bounded graph expansion and explicit App import.
 
 A compact graph connects evidence, decisions and qualifications so a task can select a bounded context packet. Capsules and artefacts make the selected material reusable by people and agents. Evaluation must measure answer quality and token use together.
 
