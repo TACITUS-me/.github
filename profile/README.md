@@ -16,6 +16,10 @@ TACITUS helps a team capture its sources, working rules and the decisions behind
 
 Each companion identifies its product. Findings, model limitations and human review remain explicit in the working tools.
 
+## Reviewer checklist
+
+Engineering teams auditing TACITUS should start with the founder's [inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md): offline evidence graphs, local inspectors, framing scorecards, and research engines — with explicit non-claims.
+
 ## Start with working code
 
 The [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) builds source-linked graphs and bounded context from exact passages and authored interpretations. It includes a generic team-knowledge ontology, task layers, BM25 selection, bounded graph expansion and explicit App import.
