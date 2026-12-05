@@ -16,6 +16,10 @@ TACITUS helps a team capture its sources, working rules and the decisions behind
 
 Each companion identifies its product. Findings, model limitations and human review remain explicit in the working tools.
 
+## What TACITUS-me is
+
+[Organization advantage](https://github.com/TACITUS-me/.github/blob/main/docs/ADVANTAGE.md): orientation + starter, not a dump of every experiment.
+
 ## Reviewer checklist
 
 Engineering teams auditing TACITUS should start with the founder's [inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md): offline evidence graphs, local inspectors, framing scorecards, and research engines — with explicit non-claims.
