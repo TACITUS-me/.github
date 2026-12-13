@@ -14,7 +14,7 @@ TACITUS is building reusable knowledge infrastructure for such teams, starting w
 | --- | --- | --- | --- |
 | Source grounding | Identify source editions, exact passages, timestamps and locators; preserve source terms | [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open), [Source Lab](https://huggingface.co/spaces/Giuliocc/tacitus-source-lab) | Offline reference and research demo |
 | Knowledge structure | Typed entities, claims, evidence relationships and explicit interpretations | [Pipeline ontology](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/ontology.md) | Reference implementation |
-| Context compilation | Select evidence and task instructions within a bounded context; export reusable capsules | [Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open), [DIALECTICA](https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3) | Reference compiler; Rust research engine |
+| Context compilation | Select evidence and task instructions within a bounded context; export reusable capsules | [Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) | Offline reference compiler |
 | Team workspace | Save context versions and artefacts, select material and review a handoff | [TACITUS App](https://app.tacitus.me/), [App import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md) | Authenticated pilot; hosted generation paused |
 | Analysis and review | Compare framing; inspect a draft and source evidence; preserve qualifications | [DOXA](https://github.com/sargonxg/DOXA-by-TACITUS), [Workbench](https://github.com/sargonxg/tacitus-workbench) | Local tools; hosted acceptance separate |
 | Audience research | Compare modeled responses and evaluate with observed survey evidence | [Wind Tunnel](https://windtunnel.tacitus.me/), [Polling Lab](https://huggingface.co/spaces/Giuliocc/windtunnel-lab) | Research; not representative polling |
@@ -39,7 +39,7 @@ This is a conceptual map. The existence of a component does not prove a live int
 - **TACITUS App:** the general team knowledge and context workspace, with repeatable analytical workflows and reviewable outputs.
 - **DOXA:** a focused instrument for comparison of political discourse and framing, not an automatic arbiter of neutrality or truth.
 - **Wind Tunnel:** an instrument for hypothesis generation, scenario comparison and survey design, not a replacement for representative human surveys.
-- **Research engines:** DIALECTICA, AGON and KAIROS investigate complementary questions in context compilation, conflict representation and temporal analysis. Their independent maturation and contracts must precede production integration.
+- Ongoing research examines how models handle competing claims, temporal relationships and changes of wording. See the [research directory](ECOSYSTEM.md).
 
 Potential commercial offerings include bounded team pilots, institutional knowledge handoff, source-linked analytical review, and research collaboration. Availability, pricing and acceptance are separate from this roadmap.
 
@@ -53,4 +53,4 @@ Do not infer that graph-based context necessarily improves quality or reduces to
 
 The [GitHub organization](https://github.com/TACITUS-me) is the public orientation point; maintained repositories may remain under [the founder's account](https://github.com/sargonxg). Hugging Face hosts public research under [tacitusme](https://huggingface.co/tacitusme) and [Giuliocc](https://huggingface.co/Giuliocc). Each project retains its own canonical repository, license, release history and security boundaries.
 
-[Reviewer checklist](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md)
+[Reviewer checklist](ADVANTAGE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md)

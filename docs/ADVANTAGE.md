@@ -1,21 +1,31 @@
-# Engineering advantage · TACITUS-me
+# How to evaluate TACITUS
 
-TACITUS is building reusable context infrastructure for policy, diplomacy and evidence-intensive knowledge work. Its engineering proposition is not simply to connect an LLM to documents, but to preserve exact source evidence, select bounded task context and expose what still requires human review.
+[Organization home](https://github.com/TACITUS-me) · [Project checks](ECOSYSTEM.md) · [System design](SYSTEM.md)
 
-## Inspect the proposition
+Start with two tasks that let a second analyst check the result without an account.
 
-| Question | Starting point |
-| --- | --- |
-| Can I reproduce the source-to-context workflow without credentials? | [Organization starter](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS) |
-| Can I inspect an actual draft alongside evidence and omissions? | [Knowledge Pipeline golden path](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/docs/GOLDEN_PATH.md) and [Workbench](https://github.com/sargonxg/tacitus-workbench) |
-| Can I compare framing rather than rely on a model verdict? | [DOXA](https://github.com/sargonxg/DOXA-by-TACITUS) |
-| Can I examine synthetic response validation? | [Wind Tunnel working paper](https://tacitus.me/research/wind-tunnel/paper/) and [Polling Lab](https://huggingface.co/spaces/Giuliocc/windtunnel-lab) |
-| Can I inspect experimental datasets, models and diagnostics? | [Public ecosystem directory](ECOSYSTEM.md) |
+## 1. Recover a missing qualification
 
-## Boundaries
+[Replay the Syria briefing](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS). Open the [recorded draft](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/examples/syria-negotiation/agent-step-2/draft.md) at the third claim. The quotation includes both the governance target and the election timetable. The draft carries forward only the first.
 
-The organization provides public orientation, community policies and the pinned open starter. Maintained code and research artifacts also live under the founder's GitHub and Hugging Face accounts. Archived predecessors are retained for provenance. The [system architecture](SYSTEM.md) distinguishes intended design from demonstrated component maturity.
+A possible revision for discussion is below.
 
-An exact citation match does not establish semantic truth; a successful local test does not prove hosted acceptance; a synthetic audience response is not representative survey evidence. Quality and efficiency improvements require fair paired evaluations on held-out tasks and human review.
+> In paragraph 4, the Council supported a Syrian-led process with a six-month target for establishing credible, inclusive and non-sectarian governance and setting a schedule and process for drafting a new constitution. It also supported free and fair elections under that constitution within 18 months, under UN supervision, with all Syrians, including the diaspora, eligible to participate.
 
-[Detailed engineering reviewer checklist](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md) · [Organization home](https://github.com/TACITUS-me) · [Research organization](https://huggingface.co/tacitusme)
+Check this wording against the [original text](https://documents.un.org/doc/undoc/gen/n15/443/34/pdf/n1544334.pdf). The paragraph records what the Council supported in 2015. An assessment of implementation would require other sources. The proposed revision leaves the original recording intact.
+
+## 2. Find a reference that moved
+
+The [NIST comparison](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/main/reference-pipeline/examples/citation-guidance) traces one instruction across two editions. The wording survives, but the reference changes from MS-2.5-008 to MS-2.5-003. Reusing the final identifier in the earlier draft points to a different action.
+
+From the starter's `maintained-pipeline/reference-pipeline` directory, run the following commands.
+
+```sh
+PYTHONPATH=src python3 examples/citation-guidance/compile.py --output build/citation-guidance
+cmp examples/citation-guidance/proof.json build/citation-guidance/proof.json
+diff -r examples/citation-guidance/compiled build/citation-guidance/compiled
+```
+
+## Judge the usefulness of the handoff
+
+Ask a second reader to locate the governing passage, name the omitted condition, recover the exact edition and explain which inferences remain open. Record elapsed time and disagreements. Repeat with the usual drafting method on a different, comparable file. The two exercises establish reproducibility on known examples. A claim of better accuracy or faster review needs independent cases and readers.

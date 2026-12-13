@@ -1,0 +1,28 @@
+name: Check public directory
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_visibility:
+        description: Compare both public GitHub listings with the maintained directory
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  directory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the portfolio limit, links, and artwork
+        run: python3 -I -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Verify the evidence exercise
+        run: node --test tacitus-demo/verify-engine.cjs
+      - name: Compare actual public visibility
+        if: github.event_name == 'workflow_dispatch' && inputs.verify_visibility
+        run: python3 -I scripts/check_profile.py --live

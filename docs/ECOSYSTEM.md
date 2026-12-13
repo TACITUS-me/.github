@@ -1,37 +1,28 @@
-# TACITUS public ecosystem directory
+# TACITUS projects and research
 
-Inventory checked 12 December 2026 against connected GitHub and Hugging Face listings. This directory is a cross-platform index, not a migration, dependency manifest or certification of readiness. Private repositories are intentionally omitted.
+[Organization home](https://github.com/TACITUS-me) · [System design](SYSTEM.md) · [Two worked examples](ADVANTAGE.md) · [Website](https://tacitus.me/)
 
-[Organization home](https://github.com/TACITUS-me) · [System architecture](SYSTEM.md) · [Founder profile](https://github.com/sargonxg) · [Company website](https://tacitus.me/)
+## Maintained GitHub directory
 
-## GitHub — software and reproducibility
+The directory covers the projects TACITUS recommends for current work. The links in the last column open the latest checks for each repository. A successful software test covers the named workflow. It cannot establish political accuracy or the availability of a hosted service.
 
-| Repository | Role | Stage |
+| Project | Responsibility | Verification |
 | --- | --- | --- |
-| [Organization profile](https://github.com/TACITUS-me/.github) | Public entry point and community policies | Maintained documentation |
-| [Open starter](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS) | Pinned reference compiler and historical notebooks | Reference |
-| [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) | Exact passages, ontology, context compilation and handoff | Offline reference |
-| [DOXA](https://github.com/sargonxg/DOXA-by-TACITUS) | Comparative political framing and evidence review | Local tool |
-| [Workbench](https://github.com/sargonxg/tacitus-workbench) | Inspect citations, source passages and omissions | Local tool |
-| [Syria political analysis](https://github.com/sargonxg/Syria-political-analysis) | Historical conflict atlas and source toolkit | Research toolkit |
-| [TCGC](https://github.com/sargonxg/TCGC_TACITUS-Conflict-Grammar-Corpus_BENCHMARK) | Conflict grammar corpus and scorer | Alpha benchmark |
-| [DIALECTICA v3](https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3) | Rust capsule compiler and knowledge engine | Research |
-| [AGON](https://github.com/sargonxg/AGON) | Conflict and evidence engine | Research |
-| [KAIROS](https://github.com/sargonxg/KAIROS-temporal-vision-TACITUS) | Temporal reasoning in institutional text | Research |
-| [Political-policy second brain](https://github.com/sargonxg/tacitus-political-policy-second-brain) | Bounded capsule integration experiment | Integration lab |
-| [World Monitor adaptation](https://github.com/sargonxg/worldmonitor_TACITUS) | Upstream global intelligence dashboard adaptation | Integration lab; AGPL-3.0 |
-| [PRAXIS A4](https://github.com/sargonxg/A4_PRAXIS_CLOUD_Work) | Earlier policy workspace source | Paused product source |
-| [DIALECTICA A2](https://github.com/TACITUS-me/DIALECTICA_by_TACITUS_A2) | Historical Python implementation | Archived |
-| [NEXUS graph experiment](https://github.com/sargonxg/cc-graph-TACITUS-upgrade) | Earlier graph application generator | Superseded experiment |
-| [CONCORDIA hackathon](https://github.com/sargonxg/H2_CONCORDIA_GHACK_SUBMISSION) | Voice AI and structured dialogue | Archived prototype |
+| [Policy examples](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS) | Pin a tested compiler revision and reproduce two handoffs | [Starter](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS/actions/workflows/maintained-reference.yml) |
+| [Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) | Build evidence packets and preserve versions and source spans | [Reference checks](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/actions/workflows/policy-reference.yml) |
+| [Workbench](https://github.com/sargonxg/tacitus-workbench) | Inspect drafts and source records locally | [Interface](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml) · [Native import](https://github.com/sargonxg/tacitus-workbench/actions/workflows/native-acceptance.yml) |
+| [DOXA](https://github.com/sargonxg/DOXA-by-TACITUS) | Compare discourse and inspect supporting passages | [Verification](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml) |
+| [Middle East research atlas](https://github.com/sargonxg/Syria-political-analysis) | Explore dated historical records and export a selection | [Research toolkit](https://github.com/sargonxg/Syria-political-analysis/actions/workflows/ci.yml) |
+| [TCGC](https://github.com/sargonxg/TCGC_TACITUS-Conflict-Grammar-Corpus_BENCHMARK) | Evaluate how a model represents conflict statements in an experimental benchmark | [Corpus checks](https://github.com/sargonxg/TCGC_TACITUS-Conflict-Grammar-Corpus_BENCHMARK/actions/workflows/ci.yml) |
+| [Organization documentation](https://github.com/TACITUS-me/.github) | Maintain this directory, worked examples and community guidance | [Directory checks](../scripts/check_profile.py) |
 
-See the [founder's public project map](https://github.com/sargonxg/sargonxg/blob/main/docs/PUBLIC_PROJECT_MAP.md) for repository-specific licenses and additional context. Unrelated personal projects are not part of TACITUS.
+Each project retains its own license, data rights and release history. The [directory file](repositories.json) lists the recommended repositories. GitHub visibility is checked separately and can include older projects during consolidation.
 
 ## Hugging Face — models, datasets and demos
 
 [Organization: tacitusme](https://huggingface.co/tacitusme) · [Founder research: Giuliocc](https://huggingface.co/Giuliocc)
 
-The connected inventory returned 23 public datasets, 10 public model repositories and six public Spaces (including the organization card). A model repository is not necessarily a validated trained checkpoint; a dataset listing is not a license to reuse every source. Consult each card.
+The links below group datasets, models and demonstrations by use. Check the individual cards for provenance, evaluation limits and reuse rights.
 
 ### Organization research: diplomatic reasoning
 
@@ -81,6 +72,6 @@ The connected inventory returned 23 public datasets, 10 public model repositorie
 
 ## Maintenance rules
 
-Keep the canonical project link rather than copying repositories merely to consolidate branding. Label archived projects, research prototypes, runnable local tools and verified hosted releases separately. Preserve upstream attribution and project-specific terms. Before linking new work, check public visibility, intended use, source licensing and documented verification status. Do not list private implementation details or imply production readiness from a successful local test.
+Keep at most seven public TACITUS repositories across both accounts, including this profile. A public archive still counts. Check consumers and preserve source notices before retiring a dependency. Run the [directory checks](../README.md) after changing a project link.
 
 [Report a broken link or documentation issue](https://github.com/TACITUS-me/.github/issues) · [Security policy](../SECURITY.md)
