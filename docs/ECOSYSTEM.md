@@ -18,6 +18,12 @@ The directory covers the projects TACITUS recommends for current work. The links
 
 Each project retains its own license, data rights and release history. The [directory file](repositories.json) lists the recommended repositories. GitHub visibility is checked separately and can include older projects during consolidation.
 
+## Reproduction record · 13 December 2026
+
+The [pinned starter check](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS/actions/runs/49113578027) ran the 57 reference tests, replayed the historical Syria briefing, compared the team handoff with the recorded export and reproduced the NIST source comparison.
+
+The [Workbench interface check](https://github.com/sargonxg/tacitus-workbench/actions/runs/49113221848) and [native acceptance run](https://github.com/sargonxg/tacitus-workbench/actions/runs/49113221886) passed at [5d23ec8](https://github.com/sargonxg/tacitus-workbench/commit/5d23ec81ae800be5330dbceca5e41885b90e79e8). The latter ran 117 tests with no skips. Native builds now use the [bundled libraries](https://github.com/sargonxg/tacitus-workbench/blob/main/docs/CORE_INTEGRATION.md), eliminating a separate checkout. The policy reader flags unmatched time intervals without editing the source or export.
+
 ## Hugging Face — models, datasets and demos
 
 [Organization: tacitusme](https://huggingface.co/tacitusme) · [Founder research: Giuliocc](https://huggingface.co/Giuliocc)

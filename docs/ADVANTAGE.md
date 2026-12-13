@@ -8,6 +8,8 @@ Start with two tasks that let a second analyst check the result without an accou
 
 [Replay the Syria briefing](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS). Open the [recorded draft](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/examples/syria-negotiation/agent-step-2/draft.md) at the third claim. The quotation includes both the governance target and the election timetable. The draft carries forward only the first.
 
+In [Workbench](https://github.com/sargonxg/tacitus-workbench/blob/main/apps/workbench/docs/policy-workflow.md), select the item marked **Check the timetable**. Workbench looks for English intervals beginning with “within” and highlights wording absent from the cited draft item. Equivalent paraphrases may trigger a prompt. The same duration can also refer to two different events. Read the passage before making a change.
+
 A possible revision for discussion is below.
 
 > In paragraph 4, the Council supported a Syrian-led process with a six-month target for establishing credible, inclusive and non-sectarian governance and setting a schedule and process for drafting a new constitution. It also supported free and fair elections under that constitution within 18 months, under UN supervision, with all Syrians, including the diaspora, eligible to participate.

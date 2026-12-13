@@ -10,7 +10,7 @@ A draft cites paragraph 4 of Security Council resolution 2254 correctly. It give
 
 [Read the draft beside the source](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/examples/syria-negotiation/agent-step-2/draft.md) · [Read the resolution](https://documents.un.org/doc/undoc/gen/n15/443/34/pdf/n1544334.pdf) · [Inspect the example in Workbench](https://github.com/sargonxg/tacitus-workbench/blob/main/apps/workbench/docs/policy-workflow.md)
 
-This is a historical exercise in reading a mandate. Neither timetable establishes what subsequently happened in Syria. A colleague picking up the file should be able to find the missing clause, check the wording and decide whether to revise the brief.
+In Workbench, load the recorded Syria briefing and select the third item. The **Check the timetable** cue highlights the words “within 18 months” in the source. A reviewer can then decide whether the omission changes the brief. The resolution records what the Council supported in 2015. It does not establish what happened next.
 
 <details>
 <summary><strong>Reproduce the briefing locally with Python 3.11+, Git and Bash</strong></summary>
@@ -46,6 +46,8 @@ Open `build/syria-agent/step-2/draft.md` and compare the third item with its quo
 | Find the project directory, contribution guide and support contacts | [Organization documentation](https://github.com/TACITUS-me/.github) |
 
 [Project checks and research directory](https://github.com/TACITUS-me/.github/blob/main/docs/ECOSYSTEM.md) · [System design](https://github.com/TACITUS-me/.github/blob/main/docs/SYSTEM.md) · [Evaluation guide](https://github.com/TACITUS-me/.github/blob/main/docs/ADVANTAGE.md)
+
+[Reproduce both handoffs and the NIST comparison](https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS/actions/runs/49113578027) · [Workbench acceptance results](https://github.com/sargonxg/tacitus-workbench/actions/runs/49113221886)
 
 ## Research and collaboration
 
